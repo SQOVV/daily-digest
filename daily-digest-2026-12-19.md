@@ -1,0 +1,145 @@
+# My Daily Digest - 2026-12-19
+
+> Sources: GitHub Search, GitHub Trending, Hacker News
+
+---
+
+## GitHub 热门开源项目
+
+> 说明：近7天新创建的 GitHub 仓库，按 Star 增长速度排名。适合发现新兴工具、热门框架和有趣的开源项目。
+
+1. ### [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+
+The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo...
+
+? 31310  |  ?? Python  |  _GitHub Search_  `ai-agent` `claude` `computer-use` `desktop-agent` `gemini`
+
+2. ### [anthropics/rattle](https://github.com/anthropics/rattle)
+
+(no description)
+
+? 11797  |  ?? Rust  |  _GitHub Search_  
+
+3. ### [saadkamal/opensky](https://github.com/saadkamal/opensky)
+
+The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w...
+
+? 5796  |  ?? JavaScript  |  _GitHub Search_  `ai-agent` `chatgpt` `codex` `computer-use` `desktop-agent`
+
+4. ### [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
+
+Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ...
+
+? 3498  |  ?? Rust  |  _GitHub Search_  `codex` `computer-use` `computer-use-agent` `deepseek` `desktop-agent`
+
+5. ### [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+
+LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r...
+
+? 2899  |  ?? C  |  _GitHub Search_  
+
+6. ### [azakhary/humanoit](https://github.com/azakhary/humanoit)
+
+Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+
+? 2589  |  ?? JavaScript  |  _GitHub Search_  
+
+7. ### [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
+
+Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+
+? 2100  |  ?? JavaScript  |  _GitHub Search_  
+
+8. ### [nexu-io/opentv](https://github.com/nexu-io/opentv)
+
+🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable wo...
+
+? 1507  |  ?? TypeScript  |  _GitHub Search_  `agent-skills` `ai-agents` `ai-video` `claude-code` `codex`
+
+9. ### [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)
+
+Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo...
+
+? 1203  |  ?? Python  |  _GitHub Search_  `agent-skill` `cc0` `gamedev` `godot` `indie-game`
+
+10. ### [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)
+
+unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
+
+? 1078  |  ?? PowerShell  |  _GitHub Search_  
+
+---
+
+## Hacker News 热门讨论
+
+> 说明：Hacker News 社区当前最热的讨论帖，涉及技术趋势、新工具发布和程序员热点话题。
+
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)  ?287  by _surprisetalk_
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)  ?999  by _rendx_
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)  ?434  by _giancarlostoro_
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)  ?131  by _cwaffles_
+- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)  ?116  by _qwertyforce_
+
+---
+
+## Codex 实用 Skills
+
+> 说明：Codex Skills 是可复用的 AI 行为指南，安装后可在对话中直接调用。安装：codex install <skill-name>
+
+| Skill | 能干什么 |
+|-------|----------|
+| `build-web-apps` | Frontend app builder - Build frontend apps with AI |
+| `agent-browser` | Browser automation CLI |
+| `figma` | Figma design to code workflow |
+| `notion-knowledge-capture` | Capture conversations into structured Notion pages |
+| `yeet` | One-click Stage-Commit-Push-PR workflow |
+| `gh-fix-ci` | Debug GitHub Actions CI failures |
+| `mcp-builder` | Guide for creating high-quality MCP Servers |
+| `diagnose` | Structured debugging loop for hard-to-reproduce bugs |
+| `codebase-migrate` | Large-scale codebase migration / multi-file refactoring |
+| `transcribe` | Transcribe audio to text with speaker diarization |
+
+---
+
+## Codex 学习资料
+
+> 说明：Codex 学习资料汇总。建议从 Karpathy 编码准则开始读，它能帮你写出更简洁、更可靠的代码。
+
+- **Karpathy Coding Guidelines** - Reduce common LLM coding mistakes, emphasizing simplicity and precision
+- **Using-Superpowers** - Checklist before starting long tasks
+- **AGENTS.md Spec** - Repository-level instruction files guiding AI agent behavior
+- **Skill-Creator Workflow** - Encapsulate repeated workflows as reusable Skills
+
+---
+
+## 常用链接
+
+> 说明：日常开发常用工具和社区入口。
+
+- [Codex GitHub](https://github.com/openai/codex)
+- [OpenAI Docs](https://platform.openai.com/docs)
+- [GitHub Trending](https://github.com/trending)
+- [Hacker News](https://news.ycombinator.com)
+
+---
+
+## 常用命令
+
+> 说明：本项目相关命令速查。可将 python digest.py 加到定时任务或 GitHub Actions 实现每日自动生成。
+
+```
+# Generate digest
+python digest.py
+
+# Start dashboard server
+python digest.py --serve
+
+# Open dashboard
+http://localhost:8080
+```
+
+---
+
+## Notes
+
+> (write your notes here)
